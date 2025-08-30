@@ -1,0 +1,32 @@
+# Python cache dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal ortamlar
+.venv/
+env/
+venv/
+
+# Jupyter notebook checkpointleri
+.ipynb_checkpoints/
+
+# Büyük veri dosyaları
+*.csv
+*.xlsx
+*.bacpac
+
+# Modeller
+*.pkl
+*.h5
+
+# Ortam değişkenleri / gizli dosyalar
+*.env
+
+# Log dosyaları
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
